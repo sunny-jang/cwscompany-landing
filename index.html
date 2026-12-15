@@ -56,15 +56,24 @@ h1,p,figure{margin:0}
 
 /* ---------- 헤더 ---------- */
 .site-header{background:#fff;border-bottom:1px solid var(--line)}
-.site-header__inner{display:flex;align-items:center;justify-content:center;min-height:66px}
+.site-header__inner{
+  display:flex;align-items:center;justify-content:center;
+  min-height:66px;
+  padding-block:clamp(10px,2vw,18px);   /* 글자를 키운 만큼 위아래 여백 확보 */
+}
 .brand{
-  font-size:clamp(1.35rem,5.4vw,1.75rem);
-  line-height:1.2;
+  /* 모바일 30~34px / 데스크톱 40~44px */
+  font-size:clamp(1.875rem,8vw,2.75rem);
+  line-height:1.15;
   font-weight:800;
-  letter-spacing:.24em;
-  text-indent:.24em;           /* 글자 간격만큼 오른쪽 여백 보정 */
+  letter-spacing:.16em;
+  text-indent:.16em;           /* 글자 간격만큼 오른쪽 여백 보정 */
   color:var(--ink);
-  white-space:nowrap;
+  white-space:nowrap;          /* 320~1440px 전 구간 한 줄 유지 */
+}
+/* 아주 좁은 화면(<=359px)에서는 자간을 줄여 한 줄·가로 넘침 없이 유지 */
+@media (max-width:359px){
+  .brand{letter-spacing:.06em;text-indent:.06em}
 }
 
 /* ---------- 소개(내용) ---------- */
@@ -136,23 +145,25 @@ h1,p,figure{margin:0}
 
 /* ★ 강조 라벨 (이미지 바로 아래 · 영상 위) */
 .caption{
-  display:flex;align-items:center;justify-content:center;gap:7px;
-  margin:18px auto 14px;
+  display:block;               /* ▼ 부터 두 줄로 자연스럽게 흐르도록 블록 배치 */
+  margin:20px auto 16px;
   width:100%;
-  padding:11px 14px;
-  border-radius:10px;
+  padding:14px 16px;
+  border-radius:12px;
   background:#fff8f1;
   border:1px solid #f6d3b0;
   color:var(--orange-deep);
-  font-size:clamp(1rem,4.6vw,1.15rem);
+  /* 모바일 22~24px / 데스크톱 23~26px */
+  font-size:clamp(1.375rem,5.6vw,1.5rem);
   font-weight:800;
   letter-spacing:-0.02em;
-  line-height:1.45;
+  line-height:1.42;
   text-align:center;
   text-wrap:balance;          /* 두 줄이 될 때 한쪽만 길게 늘어지지 않게 */
 }
-.caption__mark{color:var(--orange-light);font-size:.9em;line-height:1;flex:none}
+.caption__mark{color:var(--orange-light);font-size:1em;line-height:1;margin-right:.28em}
 .caption__txt{min-width:0}
+.caption > span{display:inline}   /* ▼와 문구를 한 덩어리로 흘려 두 줄 구성 */
 
 /* 영상 프레임 */
 .video{
@@ -222,7 +233,7 @@ body{padding-bottom:86px}
 }
 @media (min-width:720px){
   .media__grid{grid-template-columns:1fr 1fr;align-items:start}
-  .caption{font-size:clamp(1rem,2.4vw,1.15rem)}   /* 2열이 되면 칸 폭이 좁아지므로 한 줄 유지용 */
+  .caption{font-size:clamp(1.4375rem,2.2vw,1.625rem)}   /* 2열에서도 23~26px 크게 유지 */
   .video{max-width:min(100%,360px)}
   .contact__btns{max-width:460px}
   .sticky-bar{display:none}
