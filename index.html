@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>CWS COMPANY | 반도체 건설현장 안전감시단 · 화재감시자 전문 채용기업</title>
+<meta name="description" content="평택 삼성전자 P5 반도체 건설현장 안전감시단·화재감시자 채용. 특별한 기술이나 경력은 필요하지 않습니다. 지금 전화·카톡으로 문의하세요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CWS COMPANY | 안전감시단 · 화재감시자 전문 채용기업">
+<meta property="og:description" content="특별한 기술이나 경력은 필요하지 않습니다. 현장을 함께 걸으며 안전을 살피는 일, 지금 CWS와 함께하세요.">
+<meta property="og:image" content="images/safety_monitor.jpg">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preload" as="image" href="images/fire_watcher.jpg">
+<style>
+/* =========================================================
+   CWS COMPANY — 1페이지 채용 랜딩 (단일 파일 / 카페24 정적 호스팅용)
+   구성: 헤더 → 소개(내용) → 화재감시자·안전감시단 2열(공고 이미지 + 30초 요약 영상) → 문의 버튼
+   외부 라이브러리·CDN 없음. 사진/영상 경로는 각 주석 참고.
+   ========================================================= */
+:root{
+  --ink:#0f172a;
+  --ink-2:#334155;
+  --muted:#64748b;
+  --line:#e2e8f0;
+  --line-strong:#cbd5e1;
+  --paper:#ffffff;
+  --tint:#f8fafc;
+  --navy:#12325a;
+  --navy-deep:#0e2744;
+  --orange:#b45309;
+  --orange-deep:#9a3412;
+  --orange-light:#ea580c;
+  --radius:14px;
+  --max:1080px;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR","Segoe UI",sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  letter-spacing:-0.01em;
+  word-break:keep-all;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,p,figure{margin:0}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+
+/* ---------- 헤더 ---------- */
+.site-header{background:#fff;border-bottom:1px solid var(--line)}
+.site-header__inner{display:flex;align-items:center;justify-content:center;min-height:66px}
+.brand{
+  font-size:clamp(1rem,4vw,1.22rem);
+  font-weight:800;
+  letter-spacing:.24em;
+  text-indent:.24em;           /* 글자 간격만큼 오른쪽 여백 보정 */
+  color:var(--ink);
+  white-space:nowrap;
+}
+
+/* ---------- 소개(내용) ---------- */
+.intro{padding:clamp(46px,7.5vw,84px) 0 clamp(40px,7vw,76px);border-bottom:1px solid var(--line)}
+.intro__inner{max-width:660px;margin:0 auto;text-align:center}
+.intro__kicker{
+  display:inline-block;
+  font-size:.82rem;font-weight:800;letter-spacing:.08em;
+  color:var(--muted);
+}
+.intro__title{
+  margin-top:14px;
+  text-wrap:balance;
+  font-size:clamp(1.42rem,5.6vw,2.15rem);
+  line-height:1.34;
+  font-weight:800;
+  letter-spacing:-0.035em;
+  color:var(--ink);
+}
+.intro__title em{font-style:normal;color:var(--navy)}
+.intro__lead{
+  margin-top:clamp(22px,4vw,30px);
+  font-size:clamp(.98rem,3.6vw,1.08rem);
+  line-height:1.9;
+  color:var(--ink-2);
+}
+.intro__lead strong{font-weight:800;color:var(--ink)}
+.intro__hope{
+  margin-top:14px;
+  font-size:clamp(.95rem,3.6vw,1.08rem);
+  line-height:1.75;
+  font-weight:800;
+  color:var(--orange-deep);
+  word-break:normal;      /* 긴 문장이 화면 밖으로 잘리지 않도록 단어 단위 줄바꿈 허용 */
+  text-wrap:balance;
+}
+.intro__hope span{display:inline-block}
+.intro__close{
+  margin-top:clamp(20px,3.6vw,26px);
+  font-size:clamp(1rem,3.8vw,1.12rem);
+  font-weight:800;
+  color:var(--ink);
+}
+.intro__close em{font-style:normal;color:var(--navy)}
+
+/* ---------- 2열(공고 이미지 + 영상) ---------- */
+.media{padding:clamp(34px,6vw,64px) 0 clamp(36px,6vw,64px)}
+.media__grid{display:grid;gap:clamp(32px,6vw,56px)}
+.col{display:flex;flex-direction:column;min-width:0}
+
+/* 공고 이미지 */
+.photo{
+  position:relative;display:block;overflow:hidden;
+  background:var(--tint);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+}
+.photo img{width:100%;height:auto;transition:transform .35s ease}
+.photo:hover img{transform:scale(1.012)}
+.photo__zoom{
+  position:absolute;right:10px;bottom:10px;
+  display:inline-flex;align-items:center;gap:5px;
+  padding:6px 10px;border-radius:999px;
+  background:rgba(15,23,42,.72);
+  color:#fff;font-size:.72rem;font-weight:700;letter-spacing:0;
+  backdrop-filter:blur(4px);
+}
+.photo__zoom svg{width:13px;height:13px;display:block}
+
+/* ★ 강조 라벨 (이미지 바로 아래 · 영상 위) */
+.caption{
+  display:flex;align-items:center;justify-content:center;gap:7px;
+  margin:18px auto 14px;
+  width:100%;
+  padding:11px 14px;
+  border-radius:10px;
+  background:#fff8f1;
+  border:1px solid #f6d3b0;
+  color:var(--orange-deep);
+  font-size:clamp(.86rem,3.4vw,.96rem);
+  font-weight:800;
+  letter-spacing:-0.02em;
+  line-height:1.45;
+  text-align:center;
+}
+.caption__mark{color:var(--orange-light);font-size:.9em;line-height:1;flex:none}
+.caption__txt{min-width:0}
+
+/* 영상 프레임 */
+.video{
+  width:100%;
+  max-width:min(100%,320px);
+  margin:0 auto;
+  background:#0b1220;
+  border:1px solid var(--line-strong);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:0 10px 24px rgba(15,23,42,.10);
+}
+.video video{display:block;width:100%;height:auto;background:#0b1220;color-scheme:dark}
+
+/* 영상 프레임은 두 영상 모두 세로 9:16 원본 비율 그대로 표시됩니다.
+   가로(16:9) 영상으로 교체할 때는 <video> 가 원본 비율을 따르므로 별도 수정이 필요 없습니다. */
+
+/* ---------- 문의 버튼 ---------- */
+.contact{padding:clamp(34px,6vw,56px) 0 clamp(38px,6vw,60px);border-top:1px solid var(--line);background:var(--tint)}
+.contact__btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:520px;margin:0 auto}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:60px;padding:0 16px;border-radius:12px;
+  font-size:clamp(.98rem,3.6vw,1.05rem);font-weight:800;letter-spacing:-0.02em;
+  border:1px solid transparent;
+  transition:transform .15s ease,box-shadow .15s ease,background .15s ease;
+}
+.btn:active{transform:translateY(1px)}
+.btn .ico{width:19px;height:19px;flex:none;display:block}
+.btn--call{background:var(--navy);color:#fff;box-shadow:0 8px 18px rgba(18,50,90,.22)}
+.btn--call:hover{background:var(--navy-deep)}
+.btn--kakao{background:#fee500;border-color:#e8d000;color:#3b1e1e;box-shadow:0 8px 18px rgba(15,23,42,.10)}
+.btn--kakao:hover{background:#ffe93f}
+
+/* ---------- 푸터 ---------- */
+.site-footer{border-top:1px solid var(--line);padding:20px 0 22px;background:#fff}
+.site-footer p{
+  text-align:center;font-size:.76rem;font-weight:600;color:var(--muted);
+  line-height:1.7;
+}
+.site-footer strong{font-weight:800;color:var(--ink-2);letter-spacing:.08em}
+
+/* ---------- 모바일 하단 고정 바 ---------- */
+.sticky-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;
+  display:grid;grid-template-columns:1fr 1fr;gap:10px;
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(255,255,255,.97);
+  border-top:1px solid var(--line-strong);
+  box-shadow:0 -6px 20px rgba(15,23,42,.10);
+  backdrop-filter:blur(10px);
+}
+.sticky-bar .btn{min-height:52px;border-radius:11px}
+body{padding-bottom:86px}
+@media (max-width:359px){
+  .sticky-bar .btn{font-size:.86rem;gap:6px;padding:0 8px;letter-spacing:-0.03em}
+  .contact__btns .btn{font-size:.88rem;gap:6px;padding:0 10px}
+}
+
+/* ---------- 태블릿 · 데스크톱 (>=720px) : 좌우 2열 ---------- */
+/* 모바일에선 강조 문장을 두 줄로 또렷하게 */
+@media (max-width:479px){
+  .intro__hope span{display:block}
+}
+@media (min-width:560px) and (max-width:719px){
+  .media__grid{max-width:520px}
+}
+@media (min-width:720px){
+  .media__grid{grid-template-columns:1fr 1fr;align-items:start}
+  .video{max-width:min(100%,360px)}
+  .contact__btns{max-width:460px}
+  .sticky-bar{display:none}
+  body{padding-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<!-- ===================== 헤더 ===================== -->
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="#top" aria-label="CWS COMPANY">CWS COMPANY</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===================== 소개 (내용) ===================== -->
+  <section class="intro">
+    <div class="wrap intro__inner">
+      <p class="intro__kicker">반도체 건설현장</p>
+      <h1 class="intro__title">안전감시단 · 화재감시자<br><em>전문 채용기업</em></h1>
+
+      <p class="intro__lead">
+        <strong>특별한 기술이나 경력은 필요하지 않습니다.</strong><br>
+        현장을 함께 걸으며 안전을 살피고, 화재와 위험 요소를 예방하는 업무입니다.
+      </p>
+      <p class="intro__hope"><span>걷는 데 자신 있으신 분이라면</span> <span>누구나 환영합니다!</span></p>
+      <p class="intro__close">지금 바로 <em>CWS</em>와 함께하세요.</p>
+    </div>
+  </section>
+
+  <!-- ===================== 2열: 화재감시자 / 안전감시단 ===================== -->
+  <section class="media">
+    <div class="wrap media__grid">
+
+      <!-- ▼ 왼쪽: 화재감시자 -->
+      <div class="col">
+        <a class="photo" href="images/fire_watcher.jpg" target="_blank" rel="noopener" aria-label="화재감시자 모집 공고 이미지 크게 보기">
+          <img src="images/fire_watcher.jpg" alt="화재감시자 모집 공고 — 모집 500명, 일 13만원, 연장수당 18,000원"
+               width="1131" height="1390" decoding="async">
+          <span class="photo__zoom">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>
+            크게 보기
+          </span>
+        </a>
+
+        <p class="caption"><span class="caption__mark" aria-hidden="true">▼</span><span class="caption__txt">[30초 요약] 화재감시자 업무 설명 영상</span></p>
+
+        <!-- 영상 1: videos/work_guide_1.mp4 (세로 9:16). 파일 교체 시 아래 <source src> 만 바꾸세요. -->
+        <div class="video">
+          <video controls playsinline preload="metadata" poster="images/video1_poster.jpg"
+                 aria-label="화재감시자 업무 설명 영상 (30초 요약)">
+            <source src="videos/work_guide_1.mp4" type="video/mp4">
+            이 브라우저에서는 영상 재생이 지원되지 않습니다. 전화 문의(010-5293-0619)를 이용해 주세요.
+          </video>
+        </div>
+      </div>
+
+      <!-- ▼ 오른쪽: 안전감시단 -->
+      <div class="col">
+        <a class="photo" href="images/safety_monitor.jpg" target="_blank" rel="noopener" aria-label="안전감시단 모집 공고 이미지 크게 보기">
+          <img src="images/safety_monitor.jpg" alt="평택 삼성전자 P5 안전감시단 모집 공고 — 모집 100명, 월 340만원"
+               width="1125" height="1398" decoding="async">
+          <span class="photo__zoom">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>
+            크게 보기
+          </span>
+        </a>
+
+        <p class="caption"><span class="caption__mark" aria-hidden="true">▼</span><span class="caption__txt">[30초 요약] 안전감시단 업무 설명 영상</span></p>
+
+        <!-- 영상 2: videos/work_guide_2.mp4 (세로 9:16). 파일 교체 시 아래 <source src> 만 바꾸세요. -->
+        <div class="video">
+          <video controls playsinline preload="metadata" poster="images/video2_poster.jpg"
+                 aria-label="안전감시단 업무 설명 영상 (30초 요약)">
+            <source src="videos/work_guide_2.mp4" type="video/mp4">
+            이 브라우저에서는 영상 재생이 지원되지 않습니다. 전화 문의(010-5293-0619)를 이용해 주세요.
+          </video>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== 문의 버튼 ===================== -->
+  <section class="contact">
+    <div class="wrap">
+      <div class="contact__btns">
+        <a class="btn btn--call" href="tel:010-5293-0619">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          전화문의
+        </a>
+        <!-- 카톡 문의 -->
+        <a class="btn btn--kakao" href="https://open.kakao.com/o/sFUfmz1i" target="_blank" rel="noopener noreferrer" data-kakao>
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.9 3 2.8 6.2 2.8 10.2c0 2.6 1.7 4.9 4.3 6.2l-1.1 4c-.1.4.3.7.7.5l4.6-3c.2 0 .5.1.7.1 5.1 0 9.2-3.2 9.2-7.2S17.1 3 12 3Z"/></svg>
+          카톡문의
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== 푸터 ===================== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>CWS COMPANY</strong> · 채용 문의 010-5293-0619<br>
+       <!-- 사업자등록번호·주소·대표자 정보가 준비되면 이 줄에 추가하세요. -->
+       © 2026 CWS COMPANY. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ===================== 모바일 하단 고정 바 ===================== -->
+<div class="sticky-bar" role="group" aria-label="문의 바로가기">
+  <a class="btn btn--call" href="tel:010-5293-0619">
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+    전화문의
+  </a>
+  <a class="btn btn--kakao" href="https://open.kakao.com/o/sFUfmz1i" target="_blank" rel="noopener noreferrer" data-kakao>
+    <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.9 3 2.8 6.2 2.8 10.2c0 2.6 1.7 4.9 4.3 6.2l-1.1 4c-.1.4.3.7.7.5l4.6-3c.2 0 .5.1.7.1 5.1 0 9.2-3.2 9.2-7.2S17.1 3 12 3Z"/></svg>
+    카톡문의
+  </a>
+</div>
+
+<script>
+/* 카톡 링크가 아직 비어 있으면(#kakao-link) 전화 문의로 안내합니다.
+   실제 채널 주소를 넣으면 이 알림 없이 바로 이동합니다. */
+document.querySelectorAll('[data-kakao]').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    if (el.getAttribute('href') === '#kakao-link') {
+      e.preventDefault();
+      alert('카카오톡 채널 주소가 아직 연결되지 않았습니다.\n전화 문의(010-5293-0619)를 이용해 주세요.');
+    }
+  });
+});
+</script>
+</body>
+</html>
