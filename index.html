@@ -144,11 +144,12 @@ h1,p,figure{margin:0}
   background:#fff8f1;
   border:1px solid #f6d3b0;
   color:var(--orange-deep);
-  font-size:clamp(.86rem,3.4vw,.96rem);
+  font-size:clamp(1rem,4.6vw,1.15rem);
   font-weight:800;
   letter-spacing:-0.02em;
   line-height:1.45;
   text-align:center;
+  text-wrap:balance;          /* 두 줄이 될 때 한쪽만 길게 늘어지지 않게 */
 }
 .caption__mark{color:var(--orange-light);font-size:.9em;line-height:1;flex:none}
 .caption__txt{min-width:0}
@@ -221,6 +222,7 @@ body{padding-bottom:86px}
 }
 @media (min-width:720px){
   .media__grid{grid-template-columns:1fr 1fr;align-items:start}
+  .caption{font-size:clamp(1rem,2.4vw,1.15rem)}   /* 2열이 되면 칸 폭이 좁아지므로 한 줄 유지용 */
   .video{max-width:min(100%,360px)}
   .contact__btns{max-width:460px}
   .sticky-bar{display:none}
